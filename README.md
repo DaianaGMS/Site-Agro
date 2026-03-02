@@ -1,0 +1,1 @@
+Foi utilizada a linguagem HTML para estruturar toda a página do site de Agronomia, organizando seções como navbar, banner, tabelas, formulários e cards, CSS (incluindo Bootstrap e arquivo externo) para definir o estilo, layout e responsividade, e JavaScript do Bootstrap para adicionar interatividade, como o menu responsivo e o carrossel de imagens.
